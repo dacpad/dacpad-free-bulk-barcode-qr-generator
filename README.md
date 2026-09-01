@@ -2,7 +2,7 @@
 
 A completely free, lightning-fast tool to generate single and bulk Barcodes and QR Codes directly in your browser. 
 
-**🌟 Live Demo:** [https://dacpad.in/barcode](https://dacpad.in/barcode)
+**🌟 Live Demo:** [https://dacpad.in/barqr](https://dacpad.in/barqr)
 
 ### ✨ Key Features
 * **Single & Bulk Generation:** Generate single barcodes or hundreds of bulk codes in one go[cite: 2].
