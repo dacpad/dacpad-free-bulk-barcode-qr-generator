@@ -1,10 +1,11 @@
 # 🚀 free-bulk-barcode-qr-generator
 
-A completely free, lightning-fast tool to generate single and bulk Barcodes and QR Codes directly in your browser. 
+A completely free, lightning-fast tool to generate hundreds of Barcodes and QR Codes in bulk instantly. Ideal for warehouse inventory, shipping manifests, and logistics operations.
 
 **🌟 Live Demo:** [https://dacpad.in/barqr](https://dacpad.in/barqr)
 
 ### ✨ Key Features
+* **100% Ad-Free:** Clean, distraction-free interface with zero popups, tracking, or advertisements.
 * **Single & Bulk Generation:** Generate single barcodes or hundreds of bulk codes in one go.
 * **Dual Format Support:** Create both standard Barcodes and modern QR Codes.
 * **Session Persistence:** Automatically saves your inputs and generated items in browser `localStorage` so you never lose data on page refresh.
